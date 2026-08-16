@@ -1,0 +1,105 @@
+# ==========================================
+# Smart Home Controller - Git Ignore
+# ==========================================
+
+# Arduino build files
+*.hex
+*.elf
+*.eep
+*.bin
+*.map
+*.lst
+
+# Arduino IDE
+*.ino.d
+arduino-cache/
+arduino-build/
+build/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PlatformIO
+.pio/
+.piolibdeps/
+.clangd
+
+# Wokwi
+.wokwi/
+wokwi.log
+
+# Simulation temporary files
+simulation/temp/
+simulation/cache/
+simulation/*.log
+
+# Test generated files
+test_cases/temp/
+test_cases/*.log
+
+# Generated output files
+outputs/temp/
+outputs/*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Windows temporary files
+*.tmp
+*.temp
+
+# Backup files
+*.bak
+*.old
+*~
+
+# Python cache (if scripts are added later)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Credentials / API keys
+*.key
+*.pem
+secrets/
+credentials/
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+
+# IDE files
+.idea/
+
+# Node.js (if dashboard is added later)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Coverage
+coverage/
+
+# Generated documentation
+docs/_build/
+
+# Backup ZIP files
+*.zip
+
+# Keep important project files
+!.gitignore
+!README.md

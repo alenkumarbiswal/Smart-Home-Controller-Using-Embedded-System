@@ -1,0 +1,7 @@
+Temperature : 25.0 C
+Humidity    : 56.5 %
+LDR Level   : 400
+Motion      : NONE
+Light       : OFF
+Fan         : OFF
+Security    : DISARMED

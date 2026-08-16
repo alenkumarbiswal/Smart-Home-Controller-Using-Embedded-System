@@ -881,3 +881,5 @@ Smart Home Controller
 
 **A complete embedded-system proof-of-work project combining sensor interfacing, automation, security, user interaction, simulation, testing, and GitHub-ready documentation.**
 # Smart-Home-Controller-Using-Embedded-System
+#   S m a r t - H o m e - C o n t r o l l e r - U s i n g - E m b e d d e d - S y s t e m  
+ 
